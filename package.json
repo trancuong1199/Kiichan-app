@@ -1,0 +1,9 @@
+{
+  "name": "kiichain-fullstack",
+  "version": "1.0.0",
+  "scripts": {
+    "start:backend": "cd backend && npm install && npx hardhat compile",
+    "start:frontend": "cd frontend && npm install && npm run dev",
+    "dev": "npm run start:frontend"
+  }
+}
